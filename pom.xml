@@ -66,7 +66,7 @@
 
     <!-- Plugins -->
     <jdeb.version>1.15</jdeb.version>
-    <rpm-maven-plugin.version>2.5.0</rpm-maven-plugin.version>
+    <rpm-maven-plugin.version>2.5.1</rpm-maven-plugin.version>
     <lifecycle-mapping.version>1.0.0</lifecycle-mapping.version>
     <maven-antrun-plugin.version>3.1.0</maven-antrun-plugin.version>
     <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
@@ -74,7 +74,7 @@
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
   </properties>
 
   <dependencies>
